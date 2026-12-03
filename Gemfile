@@ -21,7 +21,7 @@ gem "bcrypt", "~> 3.1.20"
 gem "propshaft", "~> 1.3.1"
 
 # Use Active Storage variant
-gem "image_processing", "~> 2.2.0"
+gem "image_processing", "~> 2.2.2"
 # image_processing 2.x treats image backends as soft dependencies.
 gem "ruby-vips", "~> 2.3"
 
