@@ -237,7 +237,7 @@ GEM
       multi_xml (>= 0.5.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.2.0)
+    image_processing (2.2.2)
     imgproxy (3.0.0)
       anyway_config (~> 2.6)
     imgproxy-rails (0.3.0)
@@ -579,7 +579,7 @@ DEPENDENCIES
   groupdate (~> 6.7)
   hotwire-spark (~> 0.1.13)
   i18n-tasks!
-  image_processing (~> 2.2.0)
+  image_processing (~> 2.2.2)
   imgproxy-rails (~> 0.3.0)
   jbuilder (~> 2.15.1)
   jsbundling-rails
