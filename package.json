@@ -15,7 +15,7 @@
     "@rails/request.js": "^0.0.13",
     "@tailwindcss/cli": "^4.3.5",
     "ahoy.js": "^0.4.4",
-    "chart.js": "^4.5.0",
+    "chart.js": "^4.6.2",
     "chartkick": "^5.0.1",
     "daisyui": "^5.8.2",
     "dompurify": "^3.4.18",
