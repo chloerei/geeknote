@@ -65,7 +65,7 @@ gem "rails-i18n", "~> 8.1.0"
 
 gem "local_time", "~> 3.0.3"
 
-gem "aws-sdk-s3", "~> 1.245.2", require: false
+gem "aws-sdk-s3", "~> 1.246.1", require: false
 
 gem "imgproxy-rails", "~> 0.3.0"
 
