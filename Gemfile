@@ -61,7 +61,7 @@ gem "diffy"
 # inline email css
 gem "premailer-rails", "~> 1.12.0"
 
-gem "rails-i18n", "~> 8.1.0"
+gem "rails-i18n", "~> 8.1.1"
 
 gem "local_time", "~> 3.0.3"
 
