@@ -47,7 +47,7 @@ gem "jsbundling-rails"
 gem "cssbundling-rails"
 
 # markdown
-gem "commonmarker", "~> 2.6.1"
+gem "commonmarker", "~> 3.0.0"
 
 # code highlight
 gem "rouge", "~> 5.1.0"
