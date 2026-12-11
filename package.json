@@ -17,7 +17,7 @@
     "ahoy.js": "^0.4.4",
     "chart.js": "^4.6.2",
     "chartkick": "^5.0.1",
-    "daisyui": "^5.8.2",
+    "daisyui": "^5.8.3",
     "dompurify": "^3.5.1",
     "esbuild": "^0.28.2",
     "local-time": "^3.0.3",
