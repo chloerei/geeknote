@@ -121,5 +121,5 @@ group :test do
   gem "selenium-webdriver", ">= 4.14.0"
   # Easy installation and use of web drivers to run system tests with browsers
   gem "webdrivers"
-  gem "webmock", "~> 4.0.0"
+  gem "webmock", "~> 4.1.0"
 end
