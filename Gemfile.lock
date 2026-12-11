@@ -290,7 +290,7 @@ GEM
       net-imap
       net-pop
       net-smtp
-    mailgun-ruby (1.4.6)
+    mailgun-ruby (1.4.7)
       faraday (~> 2.1)
       faraday-multipart (< 2)
       mini_mime
@@ -584,7 +584,7 @@ DEPENDENCIES
   jbuilder (~> 2.15.1)
   jsbundling-rails
   local_time (~> 3.0.3)
-  mailgun-ruby (~> 1.4.0)
+  mailgun-ruby (~> 1.4.7)
   meilisearch-rails (~> 0.17.0)
   mission_control-jobs (~> 1.3.1)
   newrelic_rpm
