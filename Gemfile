@@ -6,7 +6,7 @@ ruby "4.0.10"
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
 gem "rails", "~> 8.1.2"
 # Use postgresql as the database for Active Record
-gem "pg", "~> 1.7.0"
+gem "pg", "~> 1.7.1"
 # Use Puma as the app server
 gem "puma", "~> 8.1.4"
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
